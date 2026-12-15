@@ -3,4 +3,4 @@ Allow: /
 Disallow: /cart.html
 Disallow: /checkout.html
 Disallow: /orders.html
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://precious-peace-production-2143c0ce.up.railway.app/sitemap.xml
