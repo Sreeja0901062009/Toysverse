@@ -1,0 +1,41 @@
+
+{
+  "storeName": "ToyVerse",
+  "description": "Discover fun, creativity and learning with exciting toys for every little explorer.",
+  "categories": [
+    "Educational Toys",
+    "Soft Toys",
+    "Remote Control Toys",
+    "Building Blocks",
+    "Outdoor Toys"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Teddy Bear",
+      "category": "Soft Toys",
+      "price": 499,
+      "description": "A soft and cuddly teddy bear for endless hugs.",
+      "image": "assets/teddy.jpg",
+      "stock": 20
+    },
+    {
+      "id": 2,
+      "name": "Building Blocks",
+      "category": "Educational Toys",
+      "price": 699,
+      "description": "Creative building blocks to develop imagination.",
+      "image": "assets/blocks.jpg",
+      "stock": 15
+    },
+    {
+      "id": 3,
+      "name": "Remote Control Car",
+      "category": "Remote Control Toys",
+      "price": 999,
+      "description": "An exciting remote control car for racing fun.",
+      "image": "assets/car.jpg",
+      "stock": 10
+    }
+  ]
+}
